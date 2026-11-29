@@ -45,4 +45,4 @@ gcc *.c -o apc
 - Improving problem-solving and data structure skills.
 
 ## Author
-Karthik N
+Karthi-KeyanG
